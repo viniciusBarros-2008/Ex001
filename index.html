@@ -1,0 +1,62 @@
+<!DOCTYPE html> <!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-br"> <!-- Elemento raiz do HTML, define o idioma da página como Português do Brasil -->
+<head> <!-- Contém metadados e links para recursos externos -->
+    <meta charset="UTF-8"> <!-- Define o conjunto de caracteres como UTF-8 para suportar acentos e símbolos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configura a página para ser responsiva em dispositivos móveis -->
+    <title>Esportes</title> <!-- Define o título que aparece na aba do navegador -->
+    <link rel="stylesheet" href="index.css"> <!-- Vincula este arquivo HTML ao arquivo de estilos CSS -->
+</head>
+<body> <!-- Contém todo o conteúdo visível da página web -->
+    <header> <!-- Define o cabeçalho da página -->
+        <h1>Esportes</h1> <!-- Título principal da página -->
+        <div> <!-- Um contêiner para agrupar o campo de busca e o botão --> 
+            <input type="text" id="caixa-busca" placeholder="Escolha um Esporte" list="esportes-sugestoes"> <!-- O atributo 'list' conecta este input com o datalist abaixo -->
+ <button id="botao-busca" onclick="iniciarBusca()">BUSCAR</button> <!-- Botão clicável. 'id' é para o CSS, 'onclick' é para JavaScript -->
+        </div>           
+    </header>
+
+    <main> <!-- Define o conteúdo principal da página -->
+        <section class="card-container"> <!-- Agrupa conteúdo relacionado, neste caso, os artigos -->            
+        <!-- <article>
+            <h2>Basquete</h2>
+            <p> Esporte coletivo 5x5.</p>
+            <p><strong>O basquetebol foi criado pelo professor de Educação Física canadense James Naismith (1861-1940), em 1891.    O esporte surgiu como uma alternativa ao inverno rigoroso da região, diferentemente dos outros praticados ao ar livre como o basebol e o futebol americano</strong></p>
+            Para saber mais, <a href="https://www.cob.org.br/time-brasil/esportes/1-basquete">Clique aqui:</a>
+        </article> -->
+            <!-- <article> 
+                <h2>Voleibol</h2>
+                <p>
+                   Esporte coletivo 6x6.
+                   <p><strong>A origem da modalidade remete ao ano de 1895, quando o americano William G. Morganresolveu idealizar a prática de um jogo menos desgastante que o basquete para os associados mais velhos da ACM. Foi assim que ele colocou uma rede semelhante a do tênis a uma altura de 1,98 metros por sobre a qual uma bola (inicialmente de basquete) era rebatida de um lado a outro com o objetivo de tocar o solo do adversário para marcar um ponto.</strong></p> 
+            
+                  <p> Para saber mais, <a href="https://www.cob.org.br/time-brasil/esportes/1-volei" target="_blank">Clique aqui:</a>
+                  
+            </article>
+            <article> Exemplo de outro artigo -->
+                <!-- <h2>Futebol</h2>
+                <p>
+                    Esporte coletivo 11x11.
+                    <p>
+                        <strong>O futebol é o esporte mais popular do mundo. Suas origens remetem às antigas civilizações que já se divertiam chutando uma bola, mas a versão mais próxima do que é conhecido hoje.Quem trouxe o futebol ao país foi o brasileiro Charles Miller, vindo da Inglaterra, em 1894, e deu o pontapé inicial para transformar a modalidade em paixão nacional.</strong>
+                    </p>
+                    
+                    Para saber mais, <a href="https://www.cob.org.br/time-brasil/esportes/1-futebol">Clique aqui:</a>
+                </p>
+
+            </article>  -->
+        </section>
+    </main>
+
+    <footer class="footer"> <!-- Define o rodapé da página. A 'class' conecta com o CSS -->
+        <ul class="footer-links"> <!-- 'ul' cria uma lista não ordenada. A 'class' conecta com o CSS -->
+            <li> <!-- 'li' representa um item da lista -->
+                <a href="https://github.com/viniciusBarros-2008" target="_blank">github</a> <!-- Link para o seu GitHub -->
+            </li>
+            <li> <!-- Outro item da lista -->
+                <a href="https://www.instagram.com/_viniciusbarros._/" target="_blank">instagram</a> <!-- Link para o seu Instagram -->
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

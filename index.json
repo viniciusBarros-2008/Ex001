@@ -1,0 +1,68 @@
+[
+    {
+        "nome": "Basquete",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjszyHDfh4EA6uyrFpFZn6NtclY44myJBywuXlJhCkIWlK3AR9VIZCSeEf-_dZnoIklIFhO0arnV_rYSk0PS-f9OaHmCldWISZYw_PFkflVU8WANn8Ej_6gshzDv04MQ4bBvtjG-kH4bYqx/s320/nba_fiba.jpg",
+        "descricao": "Esporte coletivo 5x5.",
+        "historia": "O basquetebol foi criado pelo professor de Educação Física canadense James Naismith (1861-1940), em 1891. O esporte surgiu como uma alternativa ao inverno rigoroso da região, diferentemente dos outros praticados ao ar livre como o basebol e o futebol americano",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-basquete"
+    },
+    {
+        "nome": "Voleibol",
+        "logo": "data:image/png;base64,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",
+        "descricao": "Esporte coletivo 6x6.",
+        "historia": "A origem da modalidade remete ao ano de 1895, quando o americano William G. Morganresolveu idealizar a prática de um jogo menos desgastante que o basquete para os associados mais velhos da ACM. Foi assim que ele colocou uma rede semelhante a do tênis a uma altura de 1,98 metros por sobre a qual uma bola (inicialmente de basquete) era rebatida de um lado a outro com o objetivo de tocar o solo do adversário para marcar um ponto.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-volei"
+    },
+    {
+        "nome": "Futebol",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_FIFA.svg/2560px-Flag_of_FIFA.svg.png",
+        "descricao": "Esporte coletivo 11x11.",
+        "historia": "O futebol é o esporte mais popular do mundo. Suas origens remetem às antigas civilizações que já se divertiam chutando uma bola, mas a versão mais próxima do que é conhecido hoje.Quem trouxe o futebol ao país foi o brasileiro Charles Miller, vindo da Inglaterra, em 1894, e deu o pontapé inicial para transformar a modalidade em paixão nacional.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-futebol"
+    }
+    ,
+    {
+        "nome": "Tênis",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/World_TeamTennis_logo.png/250px-World_TeamTennis_logo.png",
+        "descricao": "Esporte individual ou em duplas com raquete.",
+        "historia": "O tênis tem suas origens em jogos praticados na Europa medieval, mas a versão moderna surgiu na Inglaterra no final do século XIX. É um esporte popular em todo o mundo, disputado em diversas superfícies, como grama, saibro e quadras duras.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-tenis"
+    }
+    ,
+    {
+        "nome": "Natação",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/6/6a/2025_World_Aquatics_Championships_official_logo.png/250px-2025_World_Aquatics_Championships_official_logo.png",
+        "descricao": "Esporte individual de propulsão na água.",
+        "historia": "A natação é uma das atividades físicas mais antigas, com registros de práticas em civilizações antigas. Como esporte, começou a se desenvolver no século XIX, com a criação de clubes e competições. É um esporte completo, que trabalha diversos grupos musculares.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-natacao"
+    }
+    ,
+    {
+        "nome": "Boxe",
+        "logo": "https://img.freepik.com/vetores-premium/logotipo-do-clube-dos-campeoes-de-boxe-da-academia-de-luta_293731-83.jpg",
+        "descricao": "Esporte de combate com socos.",
+        "historia": "O boxe é uma das modalidades esportivas mais antigas do mundo, com registros que remontam à antiguidade. Os primeiros registros de lutas organizadas de boxe datam de 600 a.C., na Grécia Antiga. O esporte foi incluído nos Jogos Olímpicos de 688 a.C.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-boxe"
+    },
+    {
+        "nome": "Handebol",
+        "logo": "https://cdn.dooca.store/2976/files/02.png?v=1620750968&webp=0",
+        "descricao": "Esporte coletivo 7x7 com as mãos.",
+        "historia": "O handebol moderno foi criado pelo professor alemão Karl Schelenz, em 1919. É um esporte de equipe em que duas equipes de sete jogadores cada passam uma bola usando as mãos com o objetivo de jogá-la no gol do adversário.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-handebol"
+    },
+    {
+        "nome": "Judô",
+        "logo": "https://static.wixstatic.com/media/1f8274_490b4ae5239446b0b99459152c3b79bb~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+        "descricao": "Arte marcial japonesa e esporte de combate.",
+        "historia": "O judô foi criado no Japão em 1882 por Jigoro Kano. Ele compilou e sistematizou técnicas de antigas escolas de jujutsu para criar uma nova arte marcial focada no desenvolvimento físico, mental e moral, além da autodefesa.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-judo"
+    },
+    {
+        "nome": "Atletismo",
+        "logo": "https://static.vecteezy.com/system/resources/previews/029/872/599/non_2x/illustration-of-people-running-in-solid-color-use-for-exercising-of-athletics-logo-vector.jpg",
+        "descricao": "Conjunto de esportes com corrida, saltos e arremessos.",
+        "historia": "O atletismo é uma das formas mais antigas de competição esportiva, com suas raízes nos Jogos Olímpicos da Grécia Antiga, em 776 a.C. As modalidades incluem corridas de velocidade, meio-fundo e fundo, saltos em altura, distância e com vara, e arremessos de peso, disco e dardo.",
+        "link": "https://www.cob.org.br/time-brasil/esportes/1-atletismo"
+    }
+]
